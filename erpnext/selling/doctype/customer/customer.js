@@ -15,6 +15,10 @@ frappe.ui.form.on("Customer", {
 					frm: cur_frm,
 				}),
 			"Bank Account": () => erpnext.utils.make_bank_account(frm.doc.doctype, frm.doc.name),
+			Contact: () => {
+				frappe.dynamic_link = { doctype: frm.doctype, doc: frm.doc, fieldname: "name" };
+				frappe.new_doc("Contact");
+			},
 		};
 
 		frm.add_fetch("lead_name", "company_name", "customer_name");
