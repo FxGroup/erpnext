@@ -773,7 +773,7 @@ def send_emails(document_name, from_scheduler=False):
         sender = "ar@naturalmeds.co.nz"
         enqueue_args["sender"] = sender
     elif company == "Therahealth":
-        sender = "support@therahealth.com.au"
+        sender = "ar@therahealth.com.au"
         enqueue_args["sender"] = sender
     else:
         company = None
