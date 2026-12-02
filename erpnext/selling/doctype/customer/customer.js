@@ -15,7 +15,6 @@ frappe.ui.form.on("Customer", {
 					frm: cur_frm,
 				}),
 			"Bank Account": () => erpnext.utils.make_bank_account(frm.doc.doctype, frm.doc.name),
-			// Same as the "New Contact" button: the Contact form links itself to this customer
 			Contact: () => {
 				frappe.dynamic_link = { doctype: frm.doctype, doc: frm.doc, fieldname: "name" };
 				frappe.new_doc("Contact");
