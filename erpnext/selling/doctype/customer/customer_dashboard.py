@@ -15,6 +15,7 @@ def get_data():
             "Subscription": "party",
             "Journal Entry": "party",
             "Customer": "creation",
+            "Contact": "link_name",
         },
         "dynamic_links": {
             "party_name": ["Customer", "quotation_to"],
@@ -33,6 +34,7 @@ def get_data():
             },
             {"label": _("Orders"), "items": ["Sales Invoice", "Backorder"]},
             {"label": _("CRM"), "items": ["Interactions", "Memos"]},
+            {"label": _("Contacts"), "items": ["Contact"]},
         ],
     }
 
