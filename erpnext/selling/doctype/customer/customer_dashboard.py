@@ -15,6 +15,8 @@ def get_data():
             "Subscription": "party",
             "Journal Entry": "party",
             "Customer": "creation",
+            # Contacts link through their Dynamic Link child table
+            "Contact": "link_name",
         },
         "dynamic_links": {
             "party_name": ["Customer", "quotation_to"],
@@ -33,6 +35,8 @@ def get_data():
             },
             {"label": _("Orders"), "items": ["Sales Invoice", "Backorder"]},
             {"label": _("CRM"), "items": ["Interactions", "Memos"]},
+            # The Address & Contacts tab hides disabled and unsubscribed contacts; this lists them all
+            {"label": _("Contacts"), "items": ["Contact"]},
         ],
     }
 
