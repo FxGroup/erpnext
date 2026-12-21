@@ -2186,7 +2186,7 @@ class QueryPaymentLedger:
 				ple.party_type,
 				ple.party,
 				ple.posting_date,
-				ple.due_date,
+				Max(ple.due_date).as_("due_date"),
 				ple.account_currency.as_("currency"),
 				ple.cost_center.as_("cost_center"),
 				Sum(ple.amount).as_("amount"),
